@@ -67,6 +67,7 @@ Everyone hates creating an account just to convert a file or remove a background
 | [FeuTex WAV Bit Depth Converter](https://feutex.com/tools/wav-bit-depth/) | Convert a PCM or float WAV to 16-, 24- or 32-bit integer PCM in the browser without uploading the recording or signing up |
 | [Paper Size Chart & Pixel Calculator](https://yizhiweb.top/paper-sizes/) | Convert A, B, C, US and envelope paper sizes and get exact pixel dimensions at 72–600 DPI in the browser, no signup. |
 | [SpokesX Video Transcript & SRT/VTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) | Convert SubRip (.srt) and WebVTT (.vtt) subtitles both ways, shift cue timestamps in milliseconds, auto-time plain scripts, extract HTML transcripts and plan WCAG 2.2 audio-description pauses in the browser, no sign-up |
+| [Fattura elettronica XML in Excel (Rinveta)](https://rinveta.com/fattura-elettronica-xml-excel/?c=dir-fpa-nosignup) | Convert Italian e-invoice files (FatturaPA XML, signed P7M, ZIP) to an Excel workbook in the browser, no upload, no sign-up |
 
 ## Quick Utilities
 | Tool | What it does |
